@@ -1,0 +1,59 @@
+# ---- Secrets / local config (copy .env.example -> .env) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+
+# ---- .NET build output ----
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# ---- Node / Vite / Playwright ----
+node_modules/
+dist/
+# ...but keep the vendored Bootstrap/jQuery files the legacy MVC/Identity pages load from wwwroot/lib/*/dist
+!**/wwwroot/lib/**/dist/
+dist-*/
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+blob-report/
+tests/e2e/.auth/
+frontend/scripts/.photo-cache/
+npm-debug.log*
+*.log
+
+# ---- Python (AI service) ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ---- Local runtime ----
+.logs/
+.run/
+
+# ---- Runtime-uploaded product images (folder itself is kept) ----
+services/commerce/LittleNest.Commerce.Web/wwwroot/images/products/*
+!services/commerce/LittleNest.Commerce.Web/wwwroot/images/products/.gitkeep
+
+# ---- Editor / OS / tooling ----
+.claude/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- Archives / raw uploads ----
+*.zip
+_src1/
+_src2/
+
+# Local development settings
+**/appsettings.Development.json
